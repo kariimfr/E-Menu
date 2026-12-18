@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog Kuliner — E-Menu</title>
+    <meta
+      name="description"
+      content="Katalog kuliner E-Menu: 50 hidangan pilihan dari berbagai penjuru dunia. Cari, saring berdasarkan jenis masakan, lalu pesan lewat keranjang atau WhatsApp."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://cdn.dummyjson.com" />
+    <link rel="preconnect" href="https://dummyjson.com" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Top information bar -->
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="topbar-item">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          Jakarta, Indonesia
+        </p>
+        <p class="topbar-item topbar-hours">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg>
+          Senin–Minggu, 08.00–22.00 WIB
+        </p>
+        <div class="topbar-social">
+          <span>Ikuti Kami</span>
+          <a
+            href="https://www.instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram E-Menu"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle
+                cx="17.5"
+                cy="6.5"
+                r="1"
+                fill="currentColor"
+                stroke="none"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://www.facebook.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook E-Menu"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://www.youtube.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube E-Menu"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M22.54 6.42a2.78 2.78 0 0 0-1.95-2C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.41 19c1.71.46 8.59.46 8.59.46s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33Z"
+              />
+              <path d="m9.75 15.02 5.75-3.27-5.75-3.27v6.54Z" />
+            </svg>
+          </a>
+          <a
+            href="https://x.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="X E-Menu"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main header -->
+    <header class="site-header">
+      <div class="container header-top">
+        <div class="header-info header-info-left">
+          <span class="header-info-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+          </span>
+          <div class="header-info-text">
+            <span class="header-label">Kirim Email</span>
+            <a class="header-value" href="mailto:redaksi@e-menu.id"
+              >redaksi@e-menu.id</a
+            >
+          </div>
+        </div>
+
+        <a class="wordmark" href="index.html" aria-label="E-Menu - Beranda"
+          >E-Menu</a
+        >
+
+        <div class="header-info header-info-right">
+          <div class="header-info-text">
+            <span class="header-label">Hubungi Kami</span>
+            <a class="header-value" href="tel:+6281234567890"
+              >+62 812-3456-7890</a
+            >
+          </div>
+          <span class="header-info-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"
+              />
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="header-nav-wrap">
+        <div class="container header-nav-inner">
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+
+          <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+            <ul class="nav-list">
+              <li><a class="nav-link" href="index.html">Beranda</a></li>
+              <li>
+                <a class="nav-link" href="index.html#aktivitas">Aktivitas</a>
+              </li>
+              <li>
+                <a class="nav-link" href="index.html#destinasi">Destinasi</a>
+              </li>
+              <li>
+                <a
+                  class="nav-link is-active"
+                  href="katalog.html"
+                  aria-current="page"
+                  >Kuliner</a
+                >
+              </li>
+              <li><a class="nav-link" href="index.html#blog">Blog</a></li>
+              <li class="nav-dropdown">
+                <button
+                  class="nav-link dropdown-toggle"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="dropdown-halaman"
+                >
+                  Halaman
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </button>
+                <ul class="dropdown-menu" id="dropdown-halaman">
+                  <li><a href="katalog.html">Katalog Kuliner</a></li>
+                  <li><a href="index.html#kategori">Kategori Kuliner</a></li>
+                  <li><a href="index.html#newsletter">Newsletter</a></li>
+                  <li><a href="index.html#kontak">Kontak</a></li>
+                </ul>
+              </li>
+              <li><a class="nav-link" href="index.html#tentang">Tentang</a></li>
+              <li><a class="nav-link" href="index.html#kontak">Kontak</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              class="cart-toggle"
+              type="button"
+              data-cart-open
+              aria-label="Buka keranjang"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6 8h12l-1 12H7L6 8Z" />
+                <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+              </svg>
+              <span class="cart-toggle-label">Keranjang</span>
+              <span class="cart-badge" data-cart-badge hidden>0</span>
+            </button>
+            <button
+              class="search-toggle"
+              id="catalog-search-jump"
+              type="button"
+              aria-label="Cari di katalog"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Judul halaman -->
+      <section class="catalog-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Beranda</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Katalog Kuliner</span>
+          </nav>
+          <p class="eyebrow">Katalog Kuliner</p>
+          <h1 class="catalog-title">
+            Lima Puluh Hidangan, <span class="accent">Satu Pilihan</span> untuk
+            Hari Ini
+          </h1>
+          <p class="catalog-lead">
+            Dari pasta klasik Italia hingga semangkuk ramen yang menghangatkan —
+            telusuri koleksi resep pilihan E-Menu, tambahkan ke keranjang, lalu
+            pesan lewat WhatsApp.
+          </p>
+        </div>
+      </section>
+
+      <!-- Katalog -->
+      <section class="catalog-section" aria-labelledby="catalog-heading">
+        <div class="container">
+          <h2 class="sr-only" id="catalog-heading">Daftar hidangan</h2>
+
+          <div class="catalog-toolbar">
+            <div class="catalog-search">
+              <label class="sr-only" for="catalog-search-input"
+                >Cari hidangan, kategori, atau jenis masakan</label
+              >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <input
+                id="catalog-search-input"
+                type="search"
+                placeholder="Cari hidangan, kategori, masakan..."
+                autocomplete="off"
+              />
+            </div>
+            <div
+              class="catalog-chips"
+              id="catalog-chips"
+              role="group"
+              aria-label="Filter jenis masakan"
+            ></div>
+          </div>
+
+          <div class="catalog-meal-filter">
+            <span class="catalog-filter-label" id="meal-filter-label"
+              >Waktu Makan</span
+            >
+            <div
+              class="catalog-chips catalog-meal-chips"
+              id="catalog-meal-chips"
+              role="group"
+              aria-labelledby="meal-filter-label"
+            ></div>
+          </div>
+
+          <p
+            class="catalog-count"
+            id="catalog-count"
+            role="status"
+            aria-live="polite"
+          >
+            Memuat katalog...
+          </p>
+
+          <div class="catalog-grid" id="catalog-grid" aria-busy="true"></div>
+
+          <!-- State: gagal memuat -->
+          <div class="catalog-state" id="catalog-error" hidden>
+            <span class="catalog-state-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 8v5" />
+                <path d="M12 16.5h.01" />
+              </svg>
+            </span>
+            <h3>Katalog belum berhasil dimuat</h3>
+            <p>
+              Sepertinya koneksi ke sumber resep sedang terganggu. Coba muat
+              ulang, atau tanyakan menu langsung lewat WhatsApp.
+            </p>
+            <div class="catalog-state-actions">
+              <button class="btn btn-primary" id="catalog-retry" type="button">
+                Coba Muat Ulang
+              </button>
+              <a
+                class="btn btn-outline-dark"
+                id="catalog-error-wa"
+                href="https://wa.me/62895340248608"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tanya via WhatsApp</a
+              >
+            </div>
+          </div>
+
+          <!-- State: hasil kosong -->
+          <div class="catalog-state" id="catalog-empty" hidden>
+            <span class="catalog-state-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+                <path d="M8.5 11h5" />
+              </svg>
+            </span>
+            <h3>Belum ada hidangan yang cocok</h3>
+            <p id="catalog-empty-text">
+              Coba kata kunci lain atau pilih jenis masakan yang berbeda.
+            </p>
+            <div class="catalog-state-actions">
+              <button class="btn btn-primary" id="catalog-reset" type="button">
+                Lihat Semua Menu
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal detail hidangan -->
+    <div class="modal-layer" id="menu-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-modal-close></div>
+      <div
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        tabindex="-1"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          data-modal-close
+          aria-label="Tutup detail hidangan"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+        <div class="modal-media" id="modal-media"></div>
+        <div class="modal-content" id="modal-content"></div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="kontak">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="footer-wordmark" href="index.html">E-Menu</a>
+          <p>
+            Jurnal kuliner independen yang merayakan rasa, cerita, dan tradisi
+            makan dari seluruh penjuru dunia.
+          </p>
+          <div class="footer-social">
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram E-Menu"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle
+                  cx="17.5"
+                  cy="6.5"
+                  r="1"
+                  fill="currentColor"
+                  stroke="none"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook E-Menu"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube E-Menu"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.95-2C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.41 19c1.71.46 8.59.46 8.59.46s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33Z"
+                />
+                <path d="m9.75 15.02 5.75-3.27-5.75-3.27v6.54Z" />
+              </svg>
+            </a>
+            <a
+              href="https://x.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X E-Menu"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="index.html#aktivitas">Aktivitas</a></li>
+            <li><a href="index.html#destinasi">Destinasi</a></li>
+            <li><a href="katalog.html">Kuliner</a></li>
+            <li><a href="index.html#blog">Blog</a></li>
+            <li><a href="index.html#tentang">Tentang</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Kategori</h3>
+          <ul>
+            <li><a href="katalog.html?kategori=sarapan">Sarapan</a></li>
+            <li><a href="katalog.html?kategori=makan-siang">Makan Siang</a></li>
+            <li><a href="katalog.html?kategori=makan-malam">Makan Malam</a></li>
+            <li><a href="katalog.html?kategori=camilan">Camilan</a></li>
+            <li><a href="katalog.html?kategori=minuman">Minuman</a></li>
+            <li><a href="katalog.html?kategori=penutup">Penutup</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Kontak</h3>
+          <ul class="footer-contact">
+            <li>Jl. Kuliner No. 12, Jakarta Selatan</li>
+            <li><a href="mailto:redaksi@e-menu.id">redaksi@e-menu.id</a></li>
+            <li><a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+            <li>Senin–Minggu, 08.00–22.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; 2026 E-Menu. Semua hak dilindungi.</p>
+        <p>Dibuat untuk pecinta kuliner.</p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/animejs@3.2.2/lib/anime.min.js"></script>
+    <script src="js/keranjang.js"></script>
+    <script src="js/katalog.js"></script>
+  </body>
+</html>
